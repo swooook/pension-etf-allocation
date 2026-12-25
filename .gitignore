@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+
+# 가격 데이터는 재배포하지 않는다 (src/collect.py로 받는다)
+data/monthly_*.csv
+# PDF를 만드는 중간 파일
+report/보고서.html
